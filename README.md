@@ -1,4 +1,4 @@
-# Project Name
+# NewsForecastingAI
 
 > Forecasting news events before they make headlines.
 
